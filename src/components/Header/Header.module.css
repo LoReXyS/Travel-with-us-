@@ -1,0 +1,112 @@
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 25px;
+}
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  color: rgba(255, 255, 255, 1);
+
+  font-family: 'Helvetica';
+  font-style: Bold;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+.aItem {
+  color: rgba(255, 255, 255, 1);
+
+  font-family: 'Helvetica';
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+.aItem:hover {
+  color: #ffb36b;
+}
+.navList {
+  min-width: 500px;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.navItem {
+  min-height: 34px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid transparent;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+.navItem:hover {
+  border-color: rgba(255, 255, 255, 1);
+  transform: translateY(-2px);
+}
+
+.navItemSignUp {
+  border: 1px solid transparent;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+.navItemSignUp:hover {
+  border-color: rgba(255, 255, 255, 1);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 18px 20px;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .logo {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .navList {
+    min-width: 0;
+    max-width: none;
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navItem {
+    padding: 7px 5px;
+  }
+
+  .aItem {
+    font-size: 14px;
+  }
+}

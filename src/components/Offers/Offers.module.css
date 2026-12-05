@@ -1,0 +1,23 @@
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 24px 40px;
+}
+
+.title {
+  color: #000;
+  font-family: 'Helvetica', sans-serif;
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+}

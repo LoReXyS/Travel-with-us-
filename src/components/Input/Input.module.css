@@ -1,0 +1,143 @@
+.form {
+  width: 100%;
+  max-width: 1126px;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 8px 12px;
+
+  border-radius: 16px;
+
+  background: rgba(225, 232, 240, 0.55);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 12px;
+
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+
+  color: white;
+  font-family: 'Helvetica', sans-serif;
+  font-size: 14px;
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.chekIn,
+.checkOut,
+.guests {
+  flex: 0 1 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  height: 44px;
+
+  color: rgba(255, 255, 255, 0.9);
+  font-family: 'Helvetica', sans-serif;
+  font-size: 14px;
+
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+.chekIn:hover,
+.checkOut:hover,
+.guests:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+}
+
+.searchButton {
+  width: 110px;
+  height: 40px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: #ffffff;
+  color: #6089e8;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.searchButton:hover {
+  background: #e9efff;
+  transform: translateY(-2px);
+}
+
+.searchButton:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .form {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+
+  .input {
+    flex: 1 1 100%;
+  }
+
+  .chekIn,
+  .checkOut,
+  .guests {
+    flex: 1;
+  }
+
+  .searchButton {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .form {
+    gap: 6px;
+    border-radius: 12px;
+  }
+
+  .chekIn,
+  .checkOut,
+  .guests {
+    flex-basis: calc(33.333% - 6px);
+    gap: 4px;
+    font-size: 12px;
+  }
+
+  .chekIn img,
+  .checkOut img,
+  .guests img {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+  }
+}
